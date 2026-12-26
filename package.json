@@ -23,7 +23,7 @@
     "@uniswap/v3-periphery": "1.4.4",
     "ds-test": "github:dapphub/ds-test",
     "forge-std": "github:foundry-rs/forge-std#77041d2ce690e692d6e03cc812b57d1ddaa4d505",
-    "frax-standard-solidity": "github:FraxFinance/frax-standard-solidity#4603eb28fc17a38dc097ead3d632b6e5ea14e932",
+    "frax-standard-solidity": "github:FraxFinance/frax-standard-solidity#dba7c2981202e9e1664ab109478dfe553f90e1e6",
     "prettier": "3.5.3",
     "prettier-plugin-svelte": "3.3.3",
     "prettier-plugin-solidity": "2.0.0"
